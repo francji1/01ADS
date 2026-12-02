@@ -27,6 +27,7 @@ with a semester-long team project.
 | 5 | Embeddings from images to text: CLIP and zero-shot classification, sentence embeddings, semantic search, multilingual models | [L05_embeddings](lectures/L05_embeddings/) |
 | 6 | Word2vec from scratch and an introduction to transformers: tokenisation, attention, encoder vs. decoder, history, benchmarks vs. humans, state of the art | [L06_word2vec_transformers](lectures/L06_word2vec_transformers/) |
 | 7 | Contextual and sentence embeddings, semantic search: text generation parameters, pooling and anisotropy, a Quora search benchmark, contrastive fine-tuning live, fine-tuning a Czech encoder for classification; an extended, revised version of the notebook for self-study | [L07_sentence_embeddings](lectures/L07_sentence_embeddings/) |
+| 8 | Retrieval-augmented generation (RAG) over FJFI documents: a test set with known answers, from PDF to chunks, BM25/dense/hybrid search, reranking, generation with citations, evaluation, a Gradio chat app | [L08_rag](lectures/L08_rag/) |
 
 ## How to run the notebooks
 

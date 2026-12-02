@@ -1,0 +1,2430 @@
+[
+ {
+  "id": "q001",
+  "split": "test",
+  "type": "number",
+  "question": "kolikrat si muzu zapsat jeden predmet?",
+  "answer": "Každý předmět si student může zapsat nejvýše dvakrát.",
+  "keys": [
+   [
+    "dvakrat",
+    "2krat",
+    "2x",
+    "2 krat",
+    "dva zapis",
+    "2 zapis",
+    "nejvyse 2"
+   ]
+  ],
+  "evidence": "Každý předmět si může student zapsat nejvýše dvakrát.",
+  "doc": "szr",
+  "page": 5,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q002",
+  "split": "test",
+  "type": "number",
+  "question": "Kolik mám opravných termínů u zkoušky? Můžu jít i na druhý opravný?",
+  "answer": "Řádný a první opravný termín; druhý opravný jen pokud počet druhých opravných termínů za studium nepřekročí dvojnásobek počtu roků standardní doby studia.",
+  "keys": [
+   [
+    "dvojnasob",
+    "dvakrat tolik"
+   ]
+  ],
+  "evidence": "nepřekročí dvojnásobek počtu roků standardní doby studia",
+  "doc": "szr",
+  "page": 8,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q003",
+  "split": "dev",
+  "type": "number",
+  "question": "Jak dlouho maximálně může trvat doktorské studium na ČVUT?",
+  "answer": "Maximální doba doktorského studia je 8 let.",
+  "keys": [
+   [
+    "8 let",
+    "osm let",
+    "8 roku",
+    "osmi let"
+   ]
+  ],
+  "evidence": "a v doktorském studijním programu na 8 let",
+  "doc": "szr",
+  "page": 3,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q004",
+  "split": "test",
+  "type": "number",
+  "question": "Dá se nějak prodloužit maximální doba studia, když už mi dochází?",
+  "answer": "Výjimečně může děkan na žádost prodloužit maximální dobu studia o 8 měsíců; žádat lze v daném programu jen jednou.",
+  "keys": [
+   [
+    "8 mesic",
+    "osm mesic",
+    "osmi mesic"
+   ]
+  ],
+  "evidence": "prodloužit maximální dobu studia o 8 měsíců",
+  "doc": "szr",
+  "page": 3,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q005",
+  "split": "test",
+  "type": "number",
+  "question": "Kolik kreditů je normální zátěž za jeden semestr?",
+  "answer": "Obvykle 30 kreditů za semestr (60 za akademický rok).",
+  "keys": [
+   [
+    "30 kredit",
+    "30 kr",
+    "tricet kredit"
+   ]
+  ],
+  "evidence": "v semestru představuje zátěž obvykle 30 kreditů",
+  "doc": "szr",
+  "page": 5,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q006",
+  "split": "dev",
+  "type": "number",
+  "question": "kolik kreditu potrebuju mit po prvnim semestru bakalare, abych nevyletel?",
+  "answer": "Nejméně 15 kreditů za první semestr bakalářského studia (20 v magisterském).",
+  "keys": [
+   [
+    "15 kredit",
+    "15 kr",
+    "patnact kredit",
+    "nejmene 15",
+    "alespon 15"
+   ]
+  ],
+  "evidence": "za první semestr studia 15 20",
+  "doc": "szr",
+  "page": 11,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q007",
+  "split": "test",
+  "type": "number",
+  "question": "Jaký je minimální počet kreditů za první rok magisterského studia?",
+  "answer": "40 kreditů za první akademický rok (v bakalářském 30).",
+  "keys": [
+   [
+    "40 kredit",
+    "40 kr",
+    "ctyricet kredit",
+    "nejmene 40",
+    "alespon 40"
+   ]
+  ],
+  "evidence": "za první akademický rok studia (2 semestry) 30 40",
+  "doc": "szr",
+  "page": 11,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q008",
+  "split": "dev",
+  "type": "number",
+  "question": "Kolik kreditů musím získat ve druhém a dalších ročnících, abych mohl pokračovat?",
+  "answer": "Za každý další akademický rok nejméně 40 kreditů.",
+  "keys": [
+   [
+    "40 kredit",
+    "40 kr",
+    "ctyricet kredit",
+    "nejmene 40",
+    "alespon 40"
+   ]
+  ],
+  "evidence": "za každý další akademický rok studia (2 semestry) 40 40",
+  "doc": "szr",
+  "page": 11,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q009",
+  "split": "test",
+  "type": "number",
+  "question": "Měl jsem půl roku přerušené studium. Kolik kreditů po mně chtějí za ten rok?",
+  "answer": "Pokud student část akademického roku nebyl studentem (přerušení, přestup), stačí 20 kreditů.",
+  "keys": [
+   [
+    "20 kredit",
+    "20 kr",
+    "dvacet kredit",
+    "nejmene 20",
+    "alespon 20"
+   ]
+  ],
+  "evidence": "příslušného studijního programu (přerušení studia, přestup) 20 20",
+  "doc": "szr",
+  "page": 11,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q010",
+  "split": "test",
+  "type": "fact",
+  "question": "Co se stane, když ani při druhém zápisu povinného předmětu nedostanu zápočet?",
+  "answer": "Studium se ukončuje pro nesplnění požadavků (§ 56 odst. 1 písm. b) zákona, čl. 34 odst. 7 písm. b) SZŘ).",
+  "keys": [
+   [
+    "ukonc",
+    "vylouc",
+    "vyhoz",
+    "konec studia"
+   ]
+  ],
+  "evidence": "Pokud i při druhém zapsání povinného nebo povinně volitelného předmětu zápočet nezíská, studium se ukončuje",
+  "doc": "szr",
+  "page": 7,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q011",
+  "split": "test",
+  "type": "number",
+  "question": "Nedostal jsem zápočet a nesouhlasím s tím. Do kdy se můžu odvolat a ke komu?",
+  "answer": "Do 5 pracovních dní od záznamu v informačním systému můžete požádat vedoucího katedry o přezkoumání.",
+  "keys": [
+   [
+    "5 pracovni",
+    "pet pracovni",
+    "peti pracovni",
+    "5 dni",
+    "5 dnu",
+    "pet dni",
+    "peti dnu"
+   ],
+   [
+    "vedouci"
+   ]
+  ],
+  "evidence": "může požádat ve lhůtě 5 pracovních dní od záznamu",
+  "doc": "szr",
+  "page": 7,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q012",
+  "split": "dev",
+  "type": "number",
+  "question": "Do kdy musí vyučující zveřejnit, co je potřeba na zápočet?",
+  "answer": "V KOS nebo na webu nejpozději do konce prvního týdne po zahájení výuky předmětu.",
+  "keys": [
+   [
+    "prvniho tydne",
+    "1. tydne",
+    "prvni tyden",
+    "1. tyden",
+    "prvnim tydnu",
+    "1. tydnu"
+   ]
+  ],
+  "evidence": "do konce prvního týdne po zahájení výuky předmětu",
+  "doc": "szr",
+  "page": 7,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q013",
+  "split": "test",
+  "type": "number",
+  "question": "Jak dlouho předem musí být vypsaný termín zkoušky v KOSu?",
+  "answer": "Nejméně 7 kalendářních dnů před termínem zkoušky (u mimořádného termínu na žádost studenta může být lhůta kratší).",
+  "keys": [
+   [
+    "7 kalendar",
+    "7 dni",
+    "7 dnu",
+    "7 dny",
+    "sedm",
+    "sedmi"
+   ]
+  ],
+  "evidence": "nejméně 7 kalendářních dnů před termínem konání zkoušky",
+  "doc": "szr",
+  "page": 7,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q014",
+  "split": "test",
+  "type": "fact",
+  "question": "Můžu odmítnout známku, kterou jsem dostal u zkoušky?",
+  "answer": "Ano, student má právo výsledek nepřijmout; je pak hodnocen stupněm F.",
+  "keys": [
+   [
+    "neprijm",
+    "pravo odmitn",
+    "muze odmitn",
+    "muzete odmitn",
+    "muzes odmitn",
+    "lze odmitn",
+    "ma pravo",
+    "mate pravo"
+   ],
+   [
+    "stupnem f",
+    "stupen f",
+    "znamkou f",
+    "znamku f",
+    "znamka f",
+    "hodnocen f",
+    "(f)",
+    "nedostatecn"
+   ]
+  ],
+  "evidence": "Student má právo výsledek zkoušky nepřijmout.",
+  "doc": "szr",
+  "page": 8,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q015",
+  "split": "dev",
+  "type": "fact",
+  "question": "Můžu si u opravné zkoušky vyžádat komisi?",
+  "answer": "Ano, na žádost studenta nebo zkoušejícího se opravná zkouška koná před tříčlennou komisí jmenovanou děkanem.",
+  "keys": [
+   [
+    "triclen",
+    "tri clen",
+    "3clen",
+    "3 clen",
+    "3-clen",
+    "tremi clen",
+    "tri cleny"
+   ]
+  ],
+  "evidence": "konají se opravné zkoušky před tříčlennou komisí",
+  "doc": "szr",
+  "page": 8,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q016",
+  "split": "dev",
+  "type": "number",
+  "question": "Kolik procent potřebuju na béčko?",
+  "answer": "Stupeň B odpovídá rozmezí (90–80> %, tj. od 80 % (včetně) do méně než 90 %.",
+  "keys": [
+   [
+    "80 az 90",
+    "80–90",
+    "80-90",
+    "80 - 90",
+    "80 – 90",
+    "90–80",
+    "90-80",
+    "90 – 80",
+    "80 % az 90",
+    "80 % do 90",
+    "od 80",
+    "alespon 80",
+    "nejmene 80"
+   ]
+  ],
+  "evidence": "<100–90> (90–80> (80–70>",
+  "doc": "szr",
+  "page": 8,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q017",
+  "split": "test",
+  "type": "fact",
+  "question": "jak se pocita vazeny studijni prumer, pocitaj se do nej i zapocty?",
+  "answer": "Součet (kredity × číselná známka) děleno součtem kreditů; jen předměty se zkouškou nebo klasifikovaným zápočtem, ne samostatné zápočty; na dvě desetinná místa.",
+  "keys": [
+   [
+    "deleno",
+    "delen",
+    "deli",
+    "soucin",
+    "nasob",
+    "×",
+    "podil",
+    "krat kredit",
+    "kredity krat"
+   ],
+   [
+    "jen predmet",
+    "pouze predmet",
+    "ne samostatne",
+    "nezapocit",
+    "nepocit",
+    "nezahrn",
+    "bez zapoct",
+    "zapocty ne",
+    "ne zapoct",
+    "samostatne zapocty se",
+    "zakoncen zkouskou",
+    "zkouskou nebo klasifikovan",
+    "klasifikovanym zapoctem nebo zkouskou",
+    "klasifikovanym zapoctem a zkouskou"
+   ]
+  ],
+  "evidence": "p probíhá množinu všech předmětů zakončených zkouškou nebo klasifikovaným zápočtem",
+  "doc": "szr",
+  "page": 9,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q018",
+  "split": "dev",
+  "type": "fact",
+  "question": "Můžu si přerušit studium hned v prvním ročníku?",
+  "answer": "Zpravidla ne: nejdříve po úspěšném ukončení prvního akademického roku, s výjimkou závažných (zdravotních) důvodů, těhotenství, porodu či rodičovství.",
+  "keys": [
+   [
+    "prvniho akademickeho roku",
+    "prvniho rocniku",
+    "1. rocniku",
+    "1. roku",
+    "prvnim roce",
+    "prvniho roku",
+    "po prvnim",
+    "po 1."
+   ]
+  ],
+  "evidence": "lze studium přerušit nejdříve po úspěšném ukončení prvního akademického roku",
+  "doc": "szr",
+  "page": 10,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q019",
+  "split": "test",
+  "type": "number",
+  "question": "Na jak dlouho nejméně se dá přerušit studium?",
+  "answer": "Minimálně na jeden semestr (ve výjimečných případech kratší).",
+  "keys": [
+   [
+    "jeden semestr",
+    "1 semestr",
+    "jednoho semestru",
+    "1 semestru",
+    "jedenu semestr"
+   ]
+  ],
+  "evidence": "Minimální doba přerušení je jeden semestr",
+  "doc": "szr",
+  "page": 10,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q020",
+  "split": "test",
+  "type": "fact",
+  "question": "Zaspal jsem zápis do semestru. Co teď?",
+  "answer": "Do pěti dnů od termínu se písemně omluvit s uvedením důvodu; uzná-li děkan omluvu, stanoví náhradní termín, jinak se studium ukončuje.",
+  "keys": [
+   [
+    "pet dn",
+    "5 dn",
+    "peti dn"
+   ],
+   [
+    "omluv"
+   ]
+  ],
+  "evidence": "nebo se v určeném termínu pro zápis nezapíše, a do pěti dnů",
+  "doc": "szr",
+  "page": 9,
+  "evidence2": "omluva bude děkanem uznána, stanoví studentovi děkan náhradní termín zápisu",
+  "doc2": "szr",
+  "page2": 10,
+  "any_page": null
+ },
+ {
+  "id": "q021",
+  "split": "test",
+  "type": "number",
+  "question": "Uznají mi předměty z vysoké školy, kterou jsem studoval před šesti lety?",
+  "answer": "Ne automaticky: uznat lze jen předměty, od jejichž splnění neuplynulo více než pět let.",
+  "keys": [
+   [
+    "pet let",
+    "5 let",
+    "peti let"
+   ]
+  ],
+  "evidence": "pokud od jejich splnění neuplynulo více než pět let",
+  "doc": "szr",
+  "page": 11,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q022",
+  "split": "dev",
+  "type": "number",
+  "question": "Chci přestoupit na jiný program na ČVUT. Do kdy musím podat žádost?",
+  "answer": "Nejpozději 30 dnů před zahájením příslušného semestru (po splnění podmínek pro postup do dalšího roku).",
+  "keys": [
+   [
+    "30 dn",
+    "tricet dn",
+    "30 kalendar"
+   ]
+  ],
+  "evidence": "nejpozději 30 dnů před zahájením příslušného semestru",
+  "doc": "szr",
+  "page": 12,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q023",
+  "split": "test",
+  "type": "number",
+  "question": "Kolik nejméně členů má komise u státnic?",
+  "answer": "Nejméně 5 členů včetně předsedy.",
+  "keys": [
+   [
+    "5 clen",
+    "pet clen",
+    "peticlen",
+    "5clen",
+    "peti clen",
+    "nejmene 5",
+    "alespon 5"
+   ]
+  ],
+  "evidence": "Minimální počet členů komise včetně předsedy je 5.",
+  "doc": "szr",
+  "page": 12,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q024",
+  "split": "dev",
+  "type": "number",
+  "question": "Jak dlouho může trvat jedna část státní závěrečné zkoušky?",
+  "answer": "Jednotlivé části SZZ nemají trvat déle než 1 hodinu.",
+  "keys": [
+   [
+    "1 hodin",
+    "jedne hodin",
+    "jednu hodin",
+    "hodinu",
+    "hodinou",
+    "60 minut"
+   ]
+  ],
+  "evidence": "nemají trvat déle než 1 hodinu",
+  "doc": "szr",
+  "page": 13,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q025",
+  "split": "test",
+  "type": "number",
+  "question": "Do kdy musím udělat státnice, když už mám všechny předměty hotové?",
+  "answer": "Nejpozději do 1,5 roku ode dne splnění všech ostatních požadavků studijního programu, včetně případného opakování.",
+  "keys": [
+   [
+    "1,5 rok",
+    "1.5 rok",
+    "jeden a pul",
+    "rok a pul",
+    "18 mesic",
+    "1,5 let"
+   ]
+  ],
+  "evidence": "nejpozději do 1,5 roku ode dne splnění",
+  "doc": "szr",
+  "page": 13,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q026",
+  "split": "test",
+  "type": "number",
+  "question": "Kolikrát můžu opakovat státní závěrečnou zkoušku?",
+  "answer": "SZZ nebo kteroukoli její část lze opakovat pouze jednou.",
+  "keys": [
+   [
+    "jednou",
+    "1x",
+    "jedenkrat",
+    "jeden krat",
+    "jen jednou"
+   ]
+  ],
+  "evidence": "nebo některou z jejích částí je možné opakovat pouze jednou",
+  "doc": "szr",
+  "page": 14,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q027",
+  "split": "test",
+  "type": "fact",
+  "question": "Když mi neprojde obhajoba bakalářky, musím práci přepracovat?",
+  "answer": "Ano, přepracování práce je podmínkou pro opakování SZZ; rozsah určí děkan podle stanoviska komise.",
+  "keys": [
+   [
+    "podminkou",
+    "musite ji prepracovat",
+    "musite praci prepracovat",
+    "musis ji prepracovat",
+    "musis praci prepracovat",
+    "je nutne ji prepracovat",
+    "je nutne praci prepracovat",
+    "nutne prepracovat",
+    "je treba ji prepracovat",
+    "je treba praci prepracovat",
+    "musite ji upravit",
+    "prepracovani je",
+    "prepracovani prace je",
+    "ano, musite",
+    "ano, musis",
+    "ano, je nutne",
+    "ano, je treba",
+    "ano, prepracov",
+    "ano, prace"
+   ]
+  ],
+  "evidence": "je podmínkou pro opakování státní závěrečné zkoušky přepracování",
+  "doc": "szr",
+  "page": 14,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q028",
+  "split": "dev",
+  "type": "number",
+  "question": "Jaký průměr potřebuju na červený diplom v magistru?",
+  "answer": "Vážený průměr nejvýše 1,30 v magisterském (1,50 v bakalářském) studiu a SZZ s celkovým výsledkem A.",
+  "keys": [
+   [
+    "1,30",
+    "1.30",
+    "1,3",
+    "1.3"
+   ]
+  ],
+  "evidence": "nejvýše 1,50 u studia v bakalářském studijním programu, respektive nejvýše 1,30",
+  "doc": "szr",
+  "page": 14,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q029",
+  "split": "test",
+  "type": "number",
+  "question": "Do kolika let od zápisu musím jako doktorand odevzdat disertaci?",
+  "answer": "Nejpozději do 6 let od zápisu (pro zapsané před 1. 11. 2021 do 7 let).",
+  "keys": [
+   [
+    "6 let",
+    "sest let",
+    "sesti let"
+   ]
+  ],
+  "evidence": "Disertační práce musí být podána nejpozději do 6 let od zápisu do studia.",
+  "doc": "szr",
+  "page": 15,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q030",
+  "split": "dev",
+  "type": "number",
+  "question": "Kolik dovolené má doktorand?",
+  "answer": "6 týdnů volna v kalendářním roce.",
+  "keys": [
+   [
+    "6 tydn",
+    "sest tydn",
+    "sesti tydn"
+   ]
+  ],
+  "evidence": "Doktorand má nárok na 6 týdnů volna v kalendářním roce.",
+  "doc": "szr",
+  "page": 16,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q031",
+  "split": "dev",
+  "type": "fact",
+  "question": "Je v doktorátu povinný pobyt v zahraničí?",
+  "answer": "Ano, ale s alternativou: studium na zahraniční instituci nejméně jeden měsíc, nebo jiná forma přímé účasti na mezinárodní spolupráci (např. mezinárodní tvůrčí projekt).",
+  "keys": [
+   [
+    "mesic",
+    "mezinarodn"
+   ]
+  ],
+  "evidence": "absolvování studia na zahraniční instituci v délce nejméně jednoho měsíce",
+  "doc": "szr",
+  "page": 19,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q032",
+  "split": "test",
+  "type": "number",
+  "question": "Kolik povinných odborných předmětů má doktorand ve studijním bloku?",
+  "answer": "Čtyři až šest, z toho nejméně 4 ze souboru předmětů doktorských programů.",
+  "keys": [
+   [
+    "ctyri az sest",
+    "ctyr az sest",
+    "4 az 6",
+    "4–6",
+    "4-6",
+    "4 - 6",
+    "4 – 6",
+    "ctyri az 6",
+    "4 az sest"
+   ]
+  ],
+  "evidence": "Jejich počet je čtyři až šest",
+  "doc": "szr",
+  "page": 20,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q033",
+  "split": "test",
+  "type": "number",
+  "question": "Neudělal jsem státní doktorskou zkoušku. Kdy ji můžu opakovat?",
+  "answer": "Nejvýše jednou, nejdříve po třech měsících od neúspěšné zkoušky.",
+  "keys": [
+   [
+    "tri mesic",
+    "3 mesic",
+    "trech mesic"
+   ]
+  ],
+  "evidence": "nejvýše jednou, a to nejdříve po třech měsících",
+  "doc": "szr",
+  "page": 22,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q034",
+  "split": "test",
+  "type": "fact",
+  "question": "Jaký titul dostanu po magistru na technické fakultě ČVUT?",
+  "answer": "Inženýr (Ing., uváděný před jménem).",
+  "keys": [
+   [
+    "ing.",
+    "inzenyr"
+   ]
+  ],
+  "evidence": "v oblasti technických věd a technologií akademický titul „inženýr“",
+  "doc": "szr",
+  "page": 25,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q035",
+  "split": "dev",
+  "type": "fact",
+  "question": "Který den se počítá jako den ukončení studia, když dělám státnice po částech?",
+  "answer": "Den, kdy byla vykonána státní závěrečná zkouška nebo její poslední část.",
+  "keys": [
+   [
+    "posledni"
+   ]
+  ],
+  "evidence": "je den, kdy byla vykonána státní závěrečná zkouška nebo její poslední část",
+  "doc": "szr",
+  "page": 25,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q036",
+  "split": "test",
+  "type": "fact",
+  "question": "Je účast na přednáškách povinná?",
+  "answer": "Ne, účast na přednáškách je doporučená; účast na ostatních formách výuky se zpravidla kontroluje.",
+  "keys": [
+   [
+    "doporuc",
+    "neni povin",
+    "nepovin"
+   ]
+  ],
+  "evidence": "Účast na přednáškách je doporučená.",
+  "doc": "szr",
+  "page": 6,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q037",
+  "split": "dev",
+  "type": "number",
+  "question": "Do kdy musí být známka ze zkoušky zapsaná v KOSu?",
+  "answer": "Do 5 pracovních dnů od vykonání zkoušky (pokud děkan nestanoví kratší termín).",
+  "keys": [
+   [
+    "5 pracovni",
+    "pet pracovni",
+    "peti pracovni",
+    "5 dn",
+    "pet dn",
+    "peti dn"
+   ]
+  ],
+  "evidence": "do 5 pracovních dnů od vykonání zkoušky",
+  "doc": "szr",
+  "page": 8,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q038",
+  "split": "test",
+  "type": "multi",
+  "question": "Jak dlouho nejdéle můžu studovat bakalářský program Matematické inženýrství?",
+  "answer": "Maximální doba je dvojnásobek standardní doby; standardní doba je 3 roky, tedy 6 let (výjimečně + 8 měsíců).",
+  "keys": [
+   [
+    "6 let",
+    "sest let",
+    "sesti let"
+   ],
+   [
+    "dvojnasob",
+    "3 rok",
+    "tri rok",
+    "3 let",
+    "tri let",
+    "standardni dob"
+   ]
+  ],
+  "evidence": "na dvojnásobek standardní doby studia",
+  "doc": "szr",
+  "page": 3,
+  "evidence2": "Matematická fyzika B0541A170021 BMATIMM BMATIMIN BMATIMF P_MIB MM MINF MF 3",
+  "doc2": "bk",
+  "page2": 37,
+  "any_page": null
+ },
+ {
+  "id": "q039",
+  "split": "dev",
+  "type": "multi",
+  "question": "Byl jsem nemocný a nepřišel na zkoušku. Do kdy se můžu dodatečně omluvit?",
+  "answer": "SZŘ: do 5 pracovních dnů od termínu nebo od pominutí překážky; Zásady FJFI: nejpozději do 5 dnů od termínu; o omluvě rozhodne zkoušející.",
+  "keys": [
+   [
+    "5 pracovnich",
+    "pet pracovnich",
+    "peti pracovnich",
+    "5 dnu",
+    "pet dnu",
+    "peti dnu",
+    "5 dni",
+    "pet dni",
+    "5 kalendar"
+   ]
+  ],
+  "evidence": "pokud se student omluví do 5 pracovních dnů od termínu zkoušky",
+  "doc": "szr",
+  "page": 8,
+  "evidence2": "nejpozději do 5 dnů od termínu zkoušky, na kterou se přihlásil",
+  "doc2": "bk",
+  "page2": 51,
+  "any_page": null
+ },
+ {
+  "id": "q040",
+  "split": "test",
+  "type": "multi",
+  "question": "Můžu psát diplomovou práci v angličtině?",
+  "answer": "Ano: SZŘ i Zásady FJFI připouštějí češtinu, slovenštinu nebo angličtinu.",
+  "keys": [
+   [
+    "pripoust",
+    "v anglictine lze",
+    "lze psat v anglic",
+    "lze ji psat v anglic",
+    "lze psat i v anglic",
+    "muzete psat v anglic",
+    "muzete ji psat v anglic",
+    "muzes ji psat v anglic",
+    "muzes psat v anglic",
+    "je mozne psat v anglic",
+    "je mozno psat v anglic",
+    "v anglictine psat lze",
+    "v anglictine psat muzete",
+    "povolen",
+    "jazykem prace je cestina, slovenstina, nebo anglictina",
+    "v jazyce ceskem nebo slovenskem nebo anglickem",
+    "cestinu, slovenstinu nebo anglictinu",
+    "cestina, slovenstina nebo anglictina",
+    "ano, v anglictine",
+    "ano, diplomovou",
+    "ano, prace",
+    "ano, muzete",
+    "ano, lze",
+    "ano, je mozne"
+   ]
+  ],
+  "evidence": "psány v jazyce českém nebo slovenském nebo anglickém",
+  "doc": "szr",
+  "page": 13,
+  "evidence2": "Jazykem práce je čeština, slovenština, nebo angličtina.",
+  "doc2": "bk",
+  "page2": 52,
+  "any_page": null
+ },
+ {
+  "id": "q041",
+  "split": "dev",
+  "type": "multi",
+  "question": "Jak dlouho standardně trvá doktorské studium na FJFI?",
+  "answer": "SZŘ připouští 3 až 4 roky; na FJFI je standardní doba čtyři roky (kombinovaná forma pět až šest let).",
+  "keys": [
+   [
+    "ctyri roky",
+    "4 roky",
+    "4 let",
+    "ctyri let",
+    "ctyrlet",
+    "4 rok"
+   ]
+  ],
+  "evidence": "Standardní doba studia v doktorských studijních programech činí nejméně tři a nejvýše čtyři roky.",
+  "doc": "szr",
+  "page": 15,
+  "evidence2": "Standardní doba studia je čtyři roky.",
+  "doc2": "bk",
+  "page2": 39,
+  "any_page": null
+ },
+ {
+  "id": "q042",
+  "split": "test",
+  "type": "multi",
+  "question": "Na jak dlouho můžu odložit zveřejnění diplomky kvůli firmě?",
+  "answer": "Zásady FJFI uvádějí žádost o odklad na 1 rok až 5 let, SZŘ ČVUT však omezuje odklad nejvýše na 3 roky.",
+  "keys": [
+   [
+    "3 let",
+    "3 rok",
+    "tri rok",
+    "tri let",
+    "3 roky"
+   ],
+   [
+    "5 let",
+    "pet let"
+   ]
+  ],
+  "evidence": "nejdéle však na dobu 3 let",
+  "doc": "szr",
+  "page": 27,
+  "evidence2": "trvající 1 rok až 5 let",
+  "doc2": "bk",
+  "page2": 52,
+  "any_page": null
+ },
+ {
+  "id": "q043",
+  "split": "dev",
+  "type": "multi",
+  "question": "S jakou firmou se učí předmět Úvod do mainframe?",
+  "answer": "Předmět 01UMF (Oberhuber) se vyučuje ve spolupráci s CA Broadcom, ČR.",
+  "keys": [
+   [
+    "broadcom"
+   ]
+  ],
+  "evidence": "Úvod do mainframe (3) 01UMF Oberhuber 1+1 z",
+  "doc": "bk",
+  "page": 157,
+  "evidence2": "(3) Předmět je vyučován na základě spolupráce s CA Broadcom, ČR.",
+  "doc2": "bk",
+  "page2": 158,
+  "any_page": null
+ },
+ {
+  "id": "q044",
+  "split": "test",
+  "type": "number",
+  "question": "Můžu si už v bakaláři zapsat předměty z navazujícího magistra?",
+  "answer": "Ano, předměty z doporučeného plánu 1. ročníku navazujícího studia v součtu nejvýše za 30 kreditů, nad rámec 180 kreditů bakalářského studia.",
+  "keys": [
+   [
+    "nejvyse 30",
+    "nejvyse za 30",
+    "maximalne 30",
+    "maximalne za 30",
+    "do 30 kredit",
+    "do vyse 30",
+    "az 30 kredit",
+    "az za 30",
+    "nepresah",
+    "max. 30",
+    "max 30"
+   ]
+  ],
+  "evidence": "nepřesáhne v součtu výši 30 kreditů",
+  "doc": "bk",
+  "page": 49,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q045",
+  "split": "test",
+  "type": "fact",
+  "question": "Uznají mi v navazujícím magistru předměty, které jsem měl v bakaláři navíc mimo doporučený plán svého směru?",
+  "answer": "Ne, předměty mimo doporučené plány směru absolvované v bakalářském studiu se do navazujícího studia neuznávají.",
+  "keys": [
+   [
+    "neuzna",
+    "nelze uznat",
+    "nebudou uznan",
+    "nejsou uznav",
+    "se neuzn",
+    "nezapocit"
+   ]
+  ],
+  "evidence": "Předměty mimo doporučené plány daného studijního směru absolvované v",
+  "doc": "bk",
+  "page": 49,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q046",
+  "split": "dev",
+  "type": "fact",
+  "question": "Co všechno musím splnit, abych se mohl zapsat do dalšího ročníku?",
+  "answer": "Získat všechny zápočty a složit všechny zkoušky z povinných předmětů zapsaných podruhé a splnit minimální počet kreditů podle čl. 14 SZŘ.",
+  "keys": [
+   [
+    "zapoct"
+   ],
+   [
+    "kredit"
+   ]
+  ],
+  "evidence": "všechny zkoušky z povinných předmětů zapsaných podruhé",
+  "doc": "bk",
+  "page": 49,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q047",
+  "split": "test",
+  "type": "fact",
+  "question": "Dá se zapsat volitelný předmět na jiné vysoké škole, třeba na MFF?",
+  "answer": "Ano, na žádost adresovanou studijnímu oddělení; schválený předmět se stane volitelným předmětem studijního plánu.",
+  "keys": [
+   [
+    "studijni oddeleni",
+    "studijnimu oddeleni",
+    "studijniho oddeleni",
+    "zadost",
+    "zadosti"
+   ]
+  ],
+  "evidence": "O zápis volitelného předmětu z jiné vysoké školy mohou studenti požádat",
+  "doc": "bk",
+  "page": 50,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q048",
+  "split": "dev",
+  "type": "fact",
+  "question": "Můžu dělat zkoušku ze zimního semestru až v létě?",
+  "answer": "Ano, zkoušky a zápočty za zimní semestr lze skládat i během výuky a zkouškového období letního semestru, ne však po začátku dalšího akademického roku.",
+  "keys": [
+   [
+    "letni",
+    "leto",
+    "letniho"
+   ],
+   [
+    "lze skladat",
+    "lze je skladat",
+    "lze ji skladat",
+    "muzete skladat",
+    "muzete ji skladat",
+    "muzete je skladat",
+    "je mozne skladat",
+    "je mozno skladat",
+    "i v prubehu",
+    "skladat i"
+   ]
+  ],
+  "evidence": "Zkoušky a zápočty za zimní semestr je možné skládat i v průběhu výuky",
+  "doc": "bk",
+  "page": 50,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q049",
+  "split": "test",
+  "type": "fact",
+  "question": "Co když se na zkoušku vůbec nepřihlásím?",
+  "answer": "Pokud se student nepřihlásí na žádný termín a nedohodne jiný termín, je hodnocen známkou nedostatečně.",
+  "keys": [
+   [
+    "nedostatecn",
+    "stupnem f",
+    "znamkou f"
+   ]
+  ],
+  "evidence": "Pokud se student nepřihlásí na žádný termín zkoušky z určitého předmětu",
+  "doc": "bk",
+  "page": 51,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q050",
+  "split": "dev",
+  "type": "number",
+  "question": "Do kdy můžu přestoupit do jiné úrovně angličtiny?",
+  "answer": "Nejdéle do dvou týdnů od zahájení jazykové výuky v prvním semestru.",
+  "keys": [
+   [
+    "dvou tydn",
+    "2 tydn",
+    "dva tydn",
+    "14 dn"
+   ]
+  ],
+  "evidence": "nejdéle do dvou týdnů od zahájení jazykové výuky v prvním semestru",
+  "doc": "bk",
+  "page": 51,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q051",
+  "split": "test",
+  "type": "fact",
+  "question": "Kdy můžu dostat zadání diplomové práce?",
+  "answer": "Až po úspěšném uzavření předmětu Výzkumný úkol 2, tj. po obhajobě výzkumného úkolu.",
+  "keys": [
+   [
+    "vyzkumn"
+   ],
+   [
+    "az po",
+    "po uspesn",
+    "po obhaj",
+    "po uzavren",
+    "po absolv",
+    "po splnen",
+    "po ukonc"
+   ]
+  ],
+  "evidence": "Zadání diplomové práce je možné až po úspěšném uzavření předmětu Výzkumný úkol 2",
+  "doc": "bk",
+  "page": 52,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q052",
+  "split": "test",
+  "type": "number",
+  "question": "Do kdy si musím vyzvednout zadání bakalářky?",
+  "answer": "Do 40 dní od začátku semestru, jinak až v dalším semestru.",
+  "keys": [
+   [
+    "40 dn",
+    "ctyricet dn"
+   ]
+  ],
+  "evidence": "Student je povinen si je převzít do 40 dní od začátku semestru.",
+  "doc": "bk",
+  "page": 52,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q053",
+  "split": "test",
+  "type": "number",
+  "question": "Jak dlouho platí zadání závěrečné práce?",
+  "answer": "Zadání je platné dva roky.",
+  "keys": [
+   [
+    "dva rok",
+    "2 rok",
+    "2 let",
+    "dvou let"
+   ]
+  ],
+  "evidence": "Zadání je platné dva roky.",
+  "doc": "bk",
+  "page": 52,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q054",
+  "split": "dev",
+  "type": "fact",
+  "question": "Může být oponent mé diplomky ze stejné katedry jako vedoucí?",
+  "answer": "Ne, oponent diplomové práce nesmí mít totožné pracoviště jako vedoucí (u bakalářských prací to neplatí; výjimku může povolit děkan).",
+  "keys": [
+   [
+    "nesmi",
+    "nemuze",
+    "jine pracoviste",
+    "jineho pracoviste",
+    "jine katedry",
+    "jine katedre",
+    "odlisn"
+   ]
+  ],
+  "evidence": "Oponentem diplomové práce nesmí být osoba, která má totožné pracoviště",
+  "doc": "bk",
+  "page": 53,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q055",
+  "split": "dev",
+  "type": "number",
+  "question": "Kolikrát můžu vyjet na Erasmus?",
+  "answer": "Nejvýše 2 dlouhodobé pobyty o celkové délce nejvýše 2 semestry v každém typu studia (výjimku lze žádat).",
+  "keys": [
+   [
+    "2 dlouhodob",
+    "dva dlouhodob",
+    "2 pobyt",
+    "dva pobyt",
+    "dvakrat",
+    "2x",
+    "2 semestr",
+    "dva semestr"
+   ]
+  ],
+  "evidence": "Plánovat lze nejvýše 2 dlouhodobé pobyty",
+  "doc": "bk",
+  "page": 54,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q056",
+  "split": "test",
+  "type": "number",
+  "question": "Kolik kreditů musím získat za semestr v zahraničí?",
+  "answer": "Alespoň 20 přepočtených kreditů za semestr.",
+  "keys": [
+   [
+    "20 kredit",
+    "20 prepoct",
+    "dvacet",
+    "20 kr"
+   ]
+  ],
+  "evidence": "získání alespoň 20 přepočtených kreditů za semestr",
+  "doc": "bk",
+  "page": 54,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q057",
+  "split": "dev",
+  "type": "number",
+  "question": "How many credits do I need to complete a bachelor's degree at FJFI?",
+  "answer": "Nejméně 180 kreditů a všechny povinné a povinně volitelné předměty studijního plánu (navazující magisterské: 120).",
+  "keys": [
+   [
+    "180"
+   ]
+  ],
+  "evidence": "a získat nejméně 180 kreditů",
+  "doc": "bk",
+  "page": 54,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q058",
+  "split": "test",
+  "type": "fact",
+  "question": "Kdy jsou státnice v navazujícím magistru?",
+  "answer": "Zpravidla v červnu; podle rozhodnutí katedry i v září a únoru, případně v mimořádném termínu.",
+  "keys": [
+   [
+    "cerv"
+   ]
+  ],
+  "evidence": "SZZ navazujícího magisterského studijního programu se konají zpravidla v červnu",
+  "doc": "bk",
+  "page": 54,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q059",
+  "split": "dev",
+  "type": "fact",
+  "question": "Odevzdal jsem diplomku, ale státnice dělám až příští rok. Platí posudky?",
+  "answer": "Ne, pokud student nekonal SZZ v akademickém roce odevzdání práce, posudky pozbývají platnosti.",
+  "keys": [
+   [
+    "pozbyv",
+    "neplat",
+    "propad",
+    "prestavaj"
+   ]
+  ],
+  "evidence": "pozbývají příslušné posudky platnosti",
+  "doc": "bk",
+  "page": 55,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q060",
+  "split": "test",
+  "type": "number",
+  "question": "kdy je zkouskove v zimnim semestru 2026/27?",
+  "answer": "4. 1. 2027 – 14. 2. 2027 (6 týdnů).",
+  "keys": [
+   [
+    "4. 1. 2027",
+    "4.1.2027",
+    "4. ledna",
+    "4.1.",
+    "4. 1."
+   ],
+   [
+    "14. 2. 2027",
+    "14.2.2027",
+    "14. unora",
+    "14.2.",
+    "14. 2."
+   ]
+  ],
+  "evidence": "4. 1. 2027 – 14. 2. 2027 zkouškové období (6 týdnů)",
+  "doc": "bk",
+  "page": 5,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q061",
+  "split": "test",
+  "type": "number",
+  "question": "Od kdy do kdy jsou letos zimní prázdniny?",
+  "answer": "22. 12. 2026 – 3. 1. 2027.",
+  "keys": [
+   [
+    "22. 12",
+    "22.12",
+    "22. prosince"
+   ],
+   [
+    "3. 1",
+    "3.1.",
+    "3. ledna"
+   ]
+  ],
+  "evidence": "22. 12. 2026 – 3. 1. 2027 zimní prázdniny",
+  "doc": "bk",
+  "page": 5,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q062",
+  "split": "dev",
+  "type": "number",
+  "question": "Kdy začíná výuka v letním semestru 2027?",
+  "answer": "15. 2. 2027 (rozvrhovaná výuka do 14. 5. 2027, 13 týdnů).",
+  "keys": [
+   [
+    "15. 2",
+    "15.2",
+    "15. unora"
+   ]
+  ],
+  "evidence": "15. 2. – 14. 5. 2027 rozvrhovaná výuka (13 týdnů)",
+  "doc": "bk",
+  "page": 5,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q063",
+  "split": "test",
+  "type": "number",
+  "question": "Do kdy se musím přihlásit ke státnicím na únorový termín?",
+  "answer": "Do 30. 11. 2026.",
+  "keys": [
+   [
+    "30. 11",
+    "30.11",
+    "30. listopadu",
+    "konce listopadu",
+    "konec listopadu"
+   ]
+  ],
+  "evidence": "do 30. 11. 2026 přihláška ke SZZ na únorový termín",
+  "doc": "bk",
+  "page": 5,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q064",
+  "split": "dev",
+  "type": "number",
+  "question": "Kdy je rektorský den?",
+  "answer": "12. 5. 2027.",
+  "keys": [
+   [
+    "12. 5",
+    "12.5.",
+    "12. kvetna"
+   ]
+  ],
+  "evidence": "12. 5. 2027 rektorský den",
+  "doc": "bk",
+  "page": 5,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q065",
+  "split": "test",
+  "type": "number",
+  "question": "Kdy je imatrikulace prváků?",
+  "answer": "5. 10. 2026.",
+  "keys": [
+   [
+    "5. 10",
+    "5.10.",
+    "5. rijna",
+    "5.10.2026",
+    "5. 10. 2026"
+   ]
+  ],
+  "evidence": "5. 10. 2026 imatrikulace nových studentů",
+  "doc": "bk",
+  "page": 5,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q066",
+  "split": "test",
+  "type": "number",
+  "question": "Do kdy musím odevzdat diplomku, když chci státnice v červnu 2027?",
+  "answer": "Do 7. 5. 2027.",
+  "keys": [
+   [
+    "7. 5",
+    "7.5.",
+    "7. kvetna",
+    "7.5.2027",
+    "7. 5. 2027"
+   ]
+  ],
+  "evidence": "do 7. 5. 2027 odevzdání diplomové práce k červnové SZZ",
+  "doc": "bk",
+  "page": 5,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q067",
+  "split": "dev",
+  "type": "number",
+  "question": "When are the June state final exams in 2027?",
+  "answer": "31. 5. – 11. 6. 2027.",
+  "keys": [
+   [
+    "31. 5",
+    "31.5",
+    "31 may",
+    "may 31",
+    "31. kvetna"
+   ],
+   [
+    "11. 6",
+    "11.6",
+    "11 june",
+    "june 11",
+    "11. cervna"
+   ]
+  ],
+  "evidence": "31. 5. – 11. 6. 2027 státní závěrečné zkoušky (červnový termín)",
+  "doc": "bk",
+  "page": 5,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q068",
+  "split": "test",
+  "type": "fact",
+  "question": "Jaké jazyky musím v bakaláři povinně absolvovat?",
+  "answer": "Angličtinu a jeden druhý cizí jazyk (němčinu, francouzštinu, ruštinu nebo španělštinu); zahraniční studenti češtinu.",
+  "keys": [
+   [
+    "anglic"
+   ],
+   [
+    "nemc",
+    "francouz",
+    "rust",
+    "spanel",
+    "druhy cizi",
+    "druheho cizi",
+    "dalsi cizi"
+   ]
+  ],
+  "evidence": "Studenti musí povinně absolvovat anglický jazyk a jeden druhý cizí jazyk",
+  "doc": "bk",
+  "page": 57,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q069",
+  "split": "test",
+  "type": "fact",
+  "question": "Neumím vůbec německy, otevírá se němčina pro začátečníky?",
+  "answer": "Ne, kurzy angličtiny, němčiny a češtiny se pro začátečníky neotvírají.",
+  "keys": [
+   [
+    "ne, kurzy",
+    "ne, kurz",
+    "ne, nemcina",
+    "ne, pro zacatecniky se neotvir",
+    "ne, neotvir",
+    "ne, neotevir",
+    "nemciny a cestiny se pro zacatecniky neotvir",
+    "nemciny a cestiny se neotvir",
+    "nemcina se pro zacatecniky neotvir",
+    "nemcina se pro zacatecniky neotevir",
+    "nemcina se neotvir",
+    "nemcina se neotevir",
+    "nemcina pro zacatecniky se neotvir",
+    "nemcina pro zacatecniky se neotevir",
+    "nemcina neni pro zacatecniky",
+    "nemcina pro zacatecniky neni",
+    "nemciny pro zacatecniky se neotvir",
+    "nemciny se pro zacatecniky neotvir",
+    "kurz nemciny pro zacatecniky se neotvir",
+    "kurzy nemciny pro zacatecniky se neotvir",
+    "nemecky jazyk se pro zacatecniky neotvir",
+    "nemcinu pro zacatecniky neotvir"
+   ]
+  ],
+  "evidence": "Kurzy angličtiny, němčiny a češtiny se pro začátečníky neotvírají.",
+  "doc": "bk",
+  "page": 57,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q070",
+  "split": "test",
+  "type": "number",
+  "question": "Kolik semestrů trvá francouzština pro začátečníky a od kdy?",
+  "answer": "5 semestrů po 4 hodinách týdně, počínaje 2. semestrem studia.",
+  "keys": [
+   [
+    "5 semestr",
+    "pet semestr",
+    "peti semestr"
+   ],
+   [
+    "2. semestr",
+    "druhy semestr",
+    "druhym semestr",
+    "druheho semestr"
+   ]
+  ],
+  "evidence": "5 semestrů po 4 hodinách týdně počínaje 2. semestrem studia (začátečníci)",
+  "doc": "bk",
+  "page": 57,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q071",
+  "split": "test",
+  "type": "table",
+  "question": "Jaký kód má zkouška z angličtiny pro mírně pokročilé a za kolik je kreditů?",
+  "answer": "04XAMZK, zkouška za 4 kredity (zápočty po 2 kreditech).",
+  "keys": [
+   [
+    "04xamzk"
+   ],
+   [
+    "4 kredit",
+    "4 kr",
+    "ctyri kredit"
+   ]
+  ],
+  "evidence": "04XAMZK zk 04XAPZK zk",
+  "doc": "bk",
+  "page": 58,
+  "evidence2": "zk – zkouška – 4 kredity zk – zkouška – 4 kredity",
+  "doc2": "bk",
+  "page2": 58,
+  "any_page": null
+ },
+ {
+  "id": "q072",
+  "split": "test",
+  "type": "table",
+  "question": "Kolik kreditů je za zkoušku ze španělštiny pro začátečníky?",
+  "answer": "3 kredity (kód 04XSZZK); zápočty za semestr po 2 kreditech.",
+  "keys": [
+   [
+    "3 kredit",
+    "3 kr",
+    "tri kredit"
+   ]
+  ],
+  "evidence": "04XSZZK zk z – zápočet – 2 kredity zk – zkouška – 3 kredity",
+  "doc": "bk",
+  "page": 59,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q073",
+  "split": "dev",
+  "type": "table",
+  "question": "Kdo učí Aplikace Data Science a kolik to má kreditů?",
+  "answer": "01ADS učí Franc, zimní semestr, 1+2 kz, 4 kredity (povinně volitelný ve 2. ročníku navazujícího AMSM).",
+  "keys": [
+   [
+    "franc,",
+    "franc.",
+    "franc a",
+    "franc (",
+    "franc 1",
+    "franc 2",
+    "franc -",
+    "franc –",
+    "franc ;",
+    "franc;",
+    "franc v",
+    "franc ve",
+    "franc za",
+    "franc .",
+    "francem",
+    "franca",
+    "francovi",
+    "jiri franc",
+    "ing. franc",
+    "uci franc",
+    "vyucuje franc",
+    "prednasi franc",
+    "je franc"
+   ],
+   [
+    "4 kredit",
+    "4 kr",
+    "ctyri kredit"
+   ]
+  ],
+  "evidence": "Povinně volitelné předměty (1) Aplikace Data Science 01ADS Franc 1+2 kz - 4",
+  "doc": "bk",
+  "page": 135,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q074",
+  "split": "test",
+  "type": "table",
+  "question": "Kolik povinně volitelných předmětů si musím vybrat ve 2. ročníku magistra Aplikované matematicko-stochastické metody?",
+  "answer": "Alespoň dva ze skupiny 01ADS, 01PRR, 01FIMA, 01SFTO.",
+  "keys": [
+   [
+    "alespon dva",
+    "alespon 2",
+    "nejmene dva",
+    "nejmene 2",
+    "dva predmet",
+    "2 predmet",
+    "dva ze",
+    "dva z "
+   ]
+  ],
+  "evidence": "(1) Student si volí povinně alespoň dva předměty z této skupiny.",
+  "doc": "bk",
+  "page": 135,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q075",
+  "split": "test",
+  "type": "table",
+  "question": "Kdo přednáší Regresní analýzu dat a kolik je za ni kreditů?",
+  "answer": "01RAD: Franc, Hobza, zimní semestr, 2+2 z, zk, 5 kreditů.",
+  "keys": [
+   [
+    "franc,",
+    "franc.",
+    "franc a",
+    "franc (",
+    "franc 1",
+    "franc 2",
+    "franc -",
+    "franc –",
+    "franc ;",
+    "franc;",
+    "franc v",
+    "franc ve",
+    "franc za",
+    "franc .",
+    "francem",
+    "franca",
+    "francovi",
+    "jiri franc",
+    "ing. franc",
+    "uci franc",
+    "vyucuje franc",
+    "prednasi franc",
+    "je franc",
+    "hobza",
+    "hobzou",
+    "hobzy",
+    "hobzovi"
+   ],
+   [
+    "5 kredit",
+    "5 kr",
+    "pet kredit"
+   ]
+  ],
+  "evidence": "Regresní analýza dat 01RAD Franc, Hobza 2+2 z, zk - 5",
+  "doc": "bk",
+  "page": 134,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q076",
+  "split": "dev",
+  "type": "table",
+  "question": "Kdo učí Hluboké učení na AMSM?",
+  "answer": "01HU: Šroubek, zimní semestr, 2+2 z, zk, 4 kredity.",
+  "keys": [
+   [
+    "sroubek"
+   ]
+  ],
+  "evidence": "Hluboké učení 01HU Šroubek 2+2 z, zk - 4",
+  "doc": "bk",
+  "page": 134,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q077",
+  "split": "test",
+  "type": "table",
+  "question": "Návrh experimentů – kdo to učí, kdy a za kolik kreditů?",
+  "answer": "01NAEX: Franc, Hobza, zimní semestr, 2+1 z, zk, 3 kredity (povinný ve 2. ročníku navazujícího AMSM).",
+  "keys": [
+   [
+    "franc,",
+    "franc.",
+    "franc a",
+    "franc (",
+    "franc 1",
+    "franc 2",
+    "franc -",
+    "franc –",
+    "franc ;",
+    "franc;",
+    "franc v",
+    "franc ve",
+    "franc za",
+    "franc .",
+    "francem",
+    "franca",
+    "francovi",
+    "jiri franc",
+    "ing. franc",
+    "uci franc",
+    "vyucuje franc",
+    "prednasi franc",
+    "je franc",
+    "hobza",
+    "hobzou",
+    "hobzy",
+    "hobzovi"
+   ],
+   [
+    "3 kredit",
+    "3 kr",
+    "tri kredit"
+   ],
+   [
+    "zimn",
+    "zs",
+    "v zime"
+   ]
+  ],
+  "evidence": "Návrh experimentů 01NAEX Franc, Hobza 2+1 z, zk - 3",
+  "doc": "bk",
+  "page": 135,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q078",
+  "split": "dev",
+  "type": "table",
+  "question": "Kolik kreditů je za diplomovou práci na AMSM?",
+  "answer": "01DPAM12: 10 kreditů v zimním (0+10 z) a 20 v letním semestru (0+20 z), garant Kůs.",
+  "keys": [
+   [
+    "10 kredit",
+    "10 v zim",
+    "10 kr",
+    "deset"
+   ],
+   [
+    "20 kredit",
+    "20 v let",
+    "20 kr",
+    "dvacet"
+   ]
+  ],
+  "evidence": "Diplomová práce 1, 2 01DPAM12 Kůs 0+10 z 0+20 z 10 20",
+  "doc": "bk",
+  "page": 135,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q079",
+  "split": "test",
+  "type": "table",
+  "question": "V jakém semestru je Programování v Pythonu 1 a kdo ho učí?",
+  "answer": "18PPY1: letní semestr, 2 z, 2 kredity, Klinkovský a Mojzeš (volitelný předmět).",
+  "keys": [
+   [
+    "letni",
+    "leto"
+   ],
+   [
+    "klinkovsk",
+    "mojzes"
+   ]
+  ],
+  "evidence": "Programování v Pythonu 1 18PPY1 Klinkovský, Mojzeš - 2 z - 2",
+  "doc": "bk",
+  "page": 72,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": true
+ },
+ {
+  "id": "q080",
+  "split": "test",
+  "type": "table",
+  "question": "Kolik kreditů mají Variační metody v magistru Matematického inženýrství?",
+  "answer": "01VAM: Beneš, zimní semestr, 1+1 zk, 3 kredity.",
+  "keys": [
+   [
+    "3 kredit",
+    "3 kr",
+    "tri kredit"
+   ]
+  ],
+  "evidence": "Variační metody 01VAM Beneš 1+1 zk - 3",
+  "doc": "bk",
+  "page": 157,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": true
+ },
+ {
+  "id": "q081",
+  "split": "dev",
+  "type": "table",
+  "question": "Za kolik kreditů si musím zapsat povinně volitelné předměty v 1. ročníku navazujícího Matematického inženýrství?",
+  "answer": "Alespoň za 8 kreditů.",
+  "keys": [
+   [
+    "8 kredit",
+    "osm kredit",
+    "8 kr",
+    "osmi kredit"
+   ]
+  ],
+  "evidence": "(1) Studenti si povinně zapisují předměty alespoň za 8 kreditů.",
+  "doc": "bk",
+  "page": 158,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q082",
+  "split": "test",
+  "type": "table",
+  "question": "S kým se učí předmět Aplikovaná analýza dat v programu Aplikace informatiky v přírodních vědách?",
+  "answer": "18AAD (Šimánek, Hubínek, letní semestr, 3 kredity) se vyučuje ve spolupráci se společností BigHub.",
+  "keys": [
+   [
+    "bighub",
+    "big hub"
+   ]
+  ],
+  "evidence": "Aplikovaná analýza dat (1) 18AAD Šimánek, Hubínek - 1+1 z - 3",
+  "doc": "bk",
+  "page": 133,
+  "evidence2": "(1) Předmět je vyučován na základě spolupráce se společností BigHub.",
+  "doc2": "bk",
+  "page2": 133,
+  "any_page": null
+ },
+ {
+  "id": "q083",
+  "split": "test",
+  "type": "table",
+  "question": "Can exchange students take Compressed Sensing? Who teaches it?",
+  "answer": "Ano, 01YKOS, Vybíral, zimní semestr, 2+0 zk, 2 kredity.",
+  "keys": [
+   [
+    "vybiral"
+   ]
+  ],
+  "evidence": "Compressed Sensing 01YKOS Vybíral 2+0 zk - 2",
+  "doc": "bk",
+  "page": 175,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q084",
+  "split": "dev",
+  "type": "table",
+  "question": "Běží Teorie her každý rok?",
+  "answer": "Ne, 01TEH (Hladký, letní semestr, 2+0 zk, 2 kredity) běží pouze jedenkrát za 2 roky.",
+  "keys": [
+   [
+    "2 rok",
+    "dva rok",
+    "dvou let",
+    "2 let",
+    "kazdy druhy",
+    "ob rok",
+    "1x za 2",
+    "jednou za 2",
+    "jedenkrat za 2",
+    "jednou za dva",
+    "jedenkrat za dva"
+   ]
+  ],
+  "evidence": "Teorie her (2) 01TEH Hladký - 2+0 zk - 2",
+  "doc": "bk",
+  "page": 134,
+  "evidence2": "(2) Předmět běží pouze jedenkrát za 2 roky.",
+  "doc2": "bk",
+  "page2": 134,
+  "any_page": null
+ },
+ {
+  "id": "q085",
+  "split": "test",
+  "type": "table",
+  "question": "Jaký je kód bakalářského programu Aplikovaná informatika a jak dlouho trvá?",
+  "answer": "B0613A140022 (zkratka P_APIN), standardní doba studia 3 roky.",
+  "keys": [
+   [
+    "b0613a140022"
+   ],
+   [
+    "3 rok",
+    "tri rok",
+    "3 let",
+    "tri let"
+   ]
+  ],
+  "evidence": "Aplikovaná informatika B0613A140022 - P_APIN 3",
+  "doc": "bk",
+  "page": 37,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q086",
+  "split": "dev",
+  "type": "table",
+  "question": "Kdo učí Big Data nástroje a architektura?",
+  "answer": "18BIG: Kučera a Pokorný P., zimní semestr, 1+1 z, 3 kredity.",
+  "keys": [
+   [
+    "kucera"
+   ],
+   [
+    "pokorn"
+   ]
+  ],
+  "evidence": "Big Data nástroje a architektura (2) 18BIG Kučera, Pokorný P. 1+1 z - 3",
+  "doc": "bk",
+  "page": 135,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": true
+ },
+ {
+  "id": "q087",
+  "split": "dev",
+  "type": "fact",
+  "question": "Kdy vznikla FJFI a jak se původně jmenovala?",
+  "answer": "V roce 1955 jako Fakulta technické a jaderné fysiky, součást Univerzity Karlovy.",
+  "keys": [
+   [
+    "1955"
+   ],
+   [
+    "technicke a jaderne",
+    "univerzit"
+   ]
+  ],
+  "evidence": "byla založena v roce 1955 s původním názvem Fakulta technické a jaderné fysiky",
+  "doc": "bk",
+  "page": 3,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q088",
+  "split": "test",
+  "type": "fact",
+  "question": "Kdo byl první děkan jaderky?",
+  "answer": "Prof. RNDr. Václav Petržílka.",
+  "keys": [
+   [
+    "petrzilk"
+   ]
+  ],
+  "evidence": "Profesor Petržílka se stal prvním děkanem FJFI",
+  "doc": "bk",
+  "page": 3,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q089",
+  "split": "dev",
+  "type": "fact",
+  "question": "Who is the vice-dean for teaching at FJFI?",
+  "answer": "Prof. Mgr. Milan Krbálek, Ph.D. (proděkan pro pedagogickou činnost).",
+  "keys": [
+   [
+    "krbalek"
+   ]
+  ],
+  "evidence": "prof. Mgr. Milan Krbálek, Ph.D. pro pedagogickou činnost",
+  "doc": "bk",
+  "page": 7,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q090",
+  "split": "test",
+  "type": "fact",
+  "question": "Odkdy patří FJFI pod ČVUT?",
+  "answer": "Od roku 1959; dnešní název má od roku 1968.",
+  "keys": [
+   [
+    "1959"
+   ]
+  ],
+  "evidence": "se fakulta stala v roce 1959 součástí Českého vysokého učení technického",
+  "doc": "bk",
+  "page": 4,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q091",
+  "split": "dev",
+  "type": "fact",
+  "question": "Kdo je rektorem ČVUT?",
+  "answer": "Prof. Dr. Ing. Michal Pěchouček, MSc.",
+  "keys": [
+   [
+    "pechoucek"
+   ]
+  ],
+  "evidence": "rektor prof. Dr. Ing. Michal Pěchouček, MSc.",
+  "doc": "bk",
+  "page": 6,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q092",
+  "split": "dev",
+  "type": "number",
+  "question": "Kolik kreditů můžu za studium získat za tělocvik?",
+  "answer": "Jeden kredit za semestr (TV-1 až TV-4), za celé studium nejvýše 4 kredity.",
+  "keys": [
+   [
+    "4 kredit",
+    "ctyri kredit",
+    "4 kr",
+    "nejvyse 4",
+    "celkem 4"
+   ]
+  ],
+  "evidence": "Během studia je možné získat za tělesnou výchovu maximálně 4 kredity.",
+  "doc": "bk",
+  "page": 47,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q093",
+  "split": "test",
+  "type": "unanswerable",
+  "question": "Kolik stojí oběd v menze na Břehové?",
+  "answer": null,
+  "keys": null,
+  "evidence": null,
+  "doc": null,
+  "page": null,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q094",
+  "split": "test",
+  "type": "unanswerable",
+  "question": "Kde můžu zaparkovat auto u budovy v Trojanově ulici?",
+  "answer": null,
+  "keys": null,
+  "evidence": null,
+  "doc": null,
+  "page": null,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q095",
+  "split": "dev",
+  "type": "unanswerable",
+  "question": "Jaké je heslo na fakultní wifi?",
+  "answer": null,
+  "keys": null,
+  "evidence": null,
+  "doc": null,
+  "page": null,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q096",
+  "split": "test",
+  "type": "unanswerable",
+  "question": "Kdo učí předmět 01KSU Kvantové strojové učení a kolik má kreditů?",
+  "answer": null,
+  "keys": null,
+  "evidence": null,
+  "doc": null,
+  "page": null,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q097",
+  "split": "test",
+  "type": "unanswerable",
+  "question": "Kdy začíná zimní semestr akademického roku 2027/28?",
+  "answer": null,
+  "keys": null,
+  "evidence": null,
+  "doc": null,
+  "page": null,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q098",
+  "split": "dev",
+  "type": "unanswerable",
+  "question": "Kolik bodů z přijímaček je potřeba na bakalářské studium na FJFI?",
+  "answer": null,
+  "keys": null,
+  "evidence": null,
+  "doc": null,
+  "page": null,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q099",
+  "split": "test",
+  "type": "unanswerable",
+  "question": "Jak vysoké je prospěchové stipendium na FJFI?",
+  "answer": null,
+  "keys": null,
+  "evidence": null,
+  "doc": null,
+  "page": null,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ },
+ {
+  "id": "q100",
+  "split": "dev",
+  "type": "unanswerable",
+  "question": "How much is the tuition fee for a master's programme taught in English at FJFI?",
+  "answer": null,
+  "keys": null,
+  "evidence": null,
+  "doc": null,
+  "page": null,
+  "evidence2": null,
+  "doc2": null,
+  "page2": null,
+  "any_page": null
+ }
+]
