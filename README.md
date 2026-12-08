@@ -28,6 +28,7 @@ with a semester-long team project.
 | 6 | Word2vec from scratch and an introduction to transformers: tokenisation, attention, encoder vs. decoder, history, benchmarks vs. humans, state of the art | [L06_word2vec_transformers](lectures/L06_word2vec_transformers/) |
 | 7 | Contextual and sentence embeddings, semantic search: text generation parameters, pooling and anisotropy, a Quora search benchmark, contrastive fine-tuning live, fine-tuning a Czech encoder for classification; an extended, revised version of the notebook for self-study | [L07_sentence_embeddings](lectures/L07_sentence_embeddings/) |
 | 8 | Retrieval-augmented generation (RAG) over FJFI documents: a test set with known answers, from PDF to chunks, BM25/dense/hybrid search, reranking, generation with citations, evaluation, a Gradio chat app | [L08_rag](lectures/L08_rag/) |
+| 9 | Time series forecasting on Czech electricity data (load, solar, day-ahead price): an honest day-ahead frame, baselines, regression, ETS/SARIMA(X), tuned CatBoost, the tabular foundation model TabICL, the time series foundation models Chronos and TimesFM (zero-shot and fine-tuned), quantiles, and the switch to 15-minute prices | [L09_time_series](lectures/L09_time_series/) |
 
 ## How to run the notebooks
 
